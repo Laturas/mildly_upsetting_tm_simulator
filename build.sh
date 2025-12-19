@@ -1,0 +1,1 @@
+gcc main.c -g3 -O0 -o sim_upsetting_tm.exe
